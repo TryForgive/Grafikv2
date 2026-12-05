@@ -47,7 +47,7 @@ UID:rossmann-2026-12-08-Praca@grafik
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Praca
-DTSTART;TZID=Europe/Warsaw:20261209T160000
+DTSTART;TZID=Europe/Warsaw:20261209T140000
 DTEND;TZID=Europe/Warsaw:20261209T220000
 UID:rossmann-2026-12-09-Praca@grafik
 END:VEVENT
@@ -178,3 +178,6 @@ Aktualizacja: 2026-10-13 13:31:00
 
 Aktualizacja: 2026-10-14 15:26:03
 - Dzień: "2026-10-02" Godziny "Praca 09:00 - 16:00" zmieniono na Godziny "Odbiór za sobotę"
+
+Aktualizacja: 2026-12-05 17:53:43
+- Dzień: "2026-12-09" Godziny "Praca 16:00 - 22:00" zmieniono na Godziny "Praca 14:00 - 22:00"
