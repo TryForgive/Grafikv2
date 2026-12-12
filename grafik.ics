@@ -84,7 +84,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Praca
 DTSTART;TZID=Europe/Warsaw:20261217T120000
-DTEND;TZID=Europe/Warsaw:20261217T210000
+DTEND;TZID=Europe/Warsaw:20261217T213000
 UID:rossmann-2026-12-17-Praca@grafik
 END:VEVENT
 BEGIN:VEVENT
@@ -181,3 +181,6 @@ Aktualizacja: 2026-10-14 15:26:03
 
 Aktualizacja: 2026-12-05 17:53:43
 - Dzień: "2026-12-09" Godziny "Praca 16:00 - 22:00" zmieniono na Godziny "Praca 14:00 - 22:00"
+
+Aktualizacja: 2026-12-12 06:24:37
+- Dzień: "2026-12-17" Godziny "Praca 12:00 - 21:00" zmieniono na Godziny "Praca 12:00 - 21:30"
